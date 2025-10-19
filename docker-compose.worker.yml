@@ -91,7 +91,8 @@ services:
     volumes:
       - ./data:/app/data
       - ./public:/app/public:ro
-      - "C:\\Users\\Tech\\.aws:/root/.aws"      # optional
+      # "C:\\Users\\Tech\\.aws:/root/.aws"      # optional
       # - "/c/Users/Tech/.aws:/root/.aws:ro"
 
     restart: unless-stopped
+
